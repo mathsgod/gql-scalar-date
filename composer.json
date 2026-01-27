@@ -3,7 +3,7 @@
     "type": "library",
     "require-dev": {
         "webonyx/graphql-php": "^0.12.6",
-        "phpunit/phpunit": "^6.5"
+        "phpunit/phpunit": "^6.5 || ^8.0"
     },
     "license": "MIT",
     "authors": [
